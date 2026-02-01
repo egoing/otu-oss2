@@ -170,7 +170,7 @@
         "prettier": "3.4.2",
         "supabase": "^2.40.7",
         "tailwindcss": "^3.4.17",
-        "typescript": "5.7.3"
+        "typescript": "5.9.3"
     },
     "overrides": {
         "@types/react": "19.1.3",
